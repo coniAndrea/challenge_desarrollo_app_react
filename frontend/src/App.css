@@ -1,0 +1,152 @@
+.home-container {
+    width: 90%;
+    max-width: 900px;
+    margin: 50px auto;
+    font-family: Arial, sans-serif;
+}
+
+.home-container h1 {
+    font-size: 26px;
+    margin-bottom: 30px;
+}
+
+/* Buscador */
+
+.search-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.search-form input {
+    width: 220px;
+}
+
+/* Inputs */
+
+input {
+    padding: 9px;
+    border: 1px solid #888;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+/* Botones */
+
+button {
+    padding: 9px 18px;
+    border: 1px solid #555;
+    border-radius: 3px;
+    background-color: #e5e5e5;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #d0d0d0;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.btn-delete {
+    background-color: #eeeeee;
+    padding: 6px 12px;
+}
+
+/* Tabla */
+
+.post-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 2px solid #333;
+    margin-bottom: 35px;
+}
+
+.post-table th,
+.post-table td {
+    border: 1px solid #555;
+    padding: 10px;
+    text-align: left;
+}
+
+.post-table th {
+    background-color: #d3d3d3;
+}
+
+.post-table tbody tr:nth-child(odd) {
+    background-color: #eeeeee;
+}
+
+.post-table tbody tr:nth-child(even) {
+    background-color: #ffffff;
+}
+
+.post-table th:last-child,
+.post-table td:last-child {
+    width: 100px;
+}
+
+.empty-message {
+    text-align: center !important;
+    color: #666;
+    padding: 20px !important;
+}
+
+/* Formulario */
+
+.post-form {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.post-form input:first-child {
+    width: 150px;
+}
+
+.post-form input:nth-child(2) {
+    width: 250px;
+}
+
+/* Mensajes */
+
+.error-message {
+    color: #c62828;
+    background-color: #ffebee;
+    padding: 10px;
+    border-radius: 3px;
+}
+
+.success-message {
+    color: #2e7d32;
+    background-color: #e8f5e9;
+    padding: 10px;
+    border-radius: 3px;
+}
+
+/* Adaptación para celulares */
+
+@media (max-width: 600px) {
+    .home-container {
+        width: 95%;
+        margin: 25px auto;
+    }
+
+    .post-form {
+        flex-wrap: wrap;
+    }
+
+    .post-form input {
+        flex: 1;
+        min-width: 120px;
+    }
+
+    .post-table th,
+    .post-table td {
+        padding: 7px;
+        font-size: 13px;
+    }
+}
